@@ -6,7 +6,7 @@ import WatchlistPage from "./pages/WatchlistPage";
 
 function App() {
   return (
-    <Router>
+    <Router basename={process.env.PUBLIC_URL || "/"}>
       <Routes>
         <Route path="/" element={<Navigate to="/stocks" replace />} />
         <Route path="/stocks" element={<StocksPage />} />
