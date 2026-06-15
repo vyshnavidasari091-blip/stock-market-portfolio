@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stock-market-portfolio/static/css/main.c48fba83.css",
+    "main.js": "/stock-market-portfolio/static/js/main.74a3e82d.js",
+    "static/js/453.206586e3.chunk.js": "/stock-market-portfolio/static/js/453.206586e3.chunk.js",
+    "index.html": "/stock-market-portfolio/index.html",
+    "main.c48fba83.css.map": "/stock-market-portfolio/static/css/main.c48fba83.css.map",
+    "main.74a3e82d.js.map": "/stock-market-portfolio/static/js/main.74a3e82d.js.map",
+    "453.206586e3.chunk.js.map": "/stock-market-portfolio/static/js/453.206586e3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c48fba83.css",
+    "static/js/main.74a3e82d.js"
+  ]
+}
